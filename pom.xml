@@ -21,7 +21,7 @@
         <!-- Dependency versions -->
         <selenium.version>4.27.0</selenium.version>
         <testng.version>7.10.2</testng.version>
-        <webdrivermanager.version>5.9.2</webdrivermanager.version>
+        <webdrivermanager.version>6.1.0</webdrivermanager.version>
         <allure.version>2.29.0</allure.version>
         <extentreports.version>5.1.2</extentreports.version>
         <monte.version>0.7.7.0</monte.version>
